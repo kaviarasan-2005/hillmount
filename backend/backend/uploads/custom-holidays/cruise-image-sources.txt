@@ -1,0 +1,4 @@
+Cruise image sources (Unsplash):
+cruise-holidays.webp and frontend cruise-hero.webp: https://images.unsplash.com/photo-1548574505-5e239809ee19
+singapore-cruise.webp: https://images.unsplash.com/photo-1525625293386-3f8f99389edd
+alaska-cruise.webp (illustrative mountain landscape): https://images.unsplash.com/photo-1469474968028-56623f02e42e

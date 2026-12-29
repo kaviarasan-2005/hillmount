@@ -1,0 +1,6 @@
+import { Link } from 'react-router-dom';
+import { FOOTER_SECTIONS } from '../data/footerNavigation';
+
+export default function SiteMap() {
+  return <div className="bg-slate-50 pb-16 min-h-[65vh]"><div className="bg-[#123555] text-white"><div className="max-w-7xl mx-auto px-5 py-12"><Link to="/" className="text-xs text-blue-200 hover:underline">Home</Link><h1 className="text-4xl font-extrabold mt-5">Site Map</h1><p className="text-sm text-blue-100 mt-3">Find destinations, tours, services and company information.</p></div></div><div className="max-w-7xl mx-auto px-5 pt-8 space-y-8">{FOOTER_SECTIONS.map((tab) => <section key={tab.id} className="rounded-2xl border border-slate-200 bg-white p-5 md:p-7"><h2 className="text-xl font-extrabold text-[#142b49] mb-6">{tab.label}</h2><div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">{tab.columns.map((column) => <div key={column.heading}><h3 className="text-xs font-bold text-[#1E88E5] uppercase tracking-wider mb-3">{column.heading}</h3><ul className="space-y-2">{column.links.map((link) => <li key={link.label}><Link to={link.href} className="text-sm text-slate-600 hover:text-[#1E88E5] hover:underline">{link.label}</Link></li>)}</ul></div>)}</div></section>)}</div></div>;
+}

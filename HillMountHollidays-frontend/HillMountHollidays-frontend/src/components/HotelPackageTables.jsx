@@ -1,0 +1,12 @@
+export default function HotelPackageTables({ groups = [] }) {
+  return <section className="bg-white rounded-2xl border border-gray-100 p-5 shadow-sm">
+    <h2 className="text-xl md:text-2xl font-extrabold text-[#175384] mb-5">Hotel Options &amp; Package Cost</h2>
+    {!groups.length && <p className="text-sm text-slate-500 py-5">Hotel options and package costs will be confirmed by our team.</p>}
+    {groups.map((group, index) => <div key={group._id || index} className={index ? 'mt-8' : ''}>
+      {group.minimumGuests && <p className="text-sm text-slate-600 mb-4">Package cost applies for a minimum of <strong>{group.minimumGuests} guests</strong> travelling together.</p>}
+      <h3 className="text-lg md:text-xl font-extrabold text-[#175384] mb-4">{group.category || 'Hotel option'}{group.pricePerAdult != null && group.pricePerAdult > 0 ? ` - INR ${Number(group.pricePerAdult).toLocaleString('en-IN')}/- per adult on ${group.occupancy || 'double'} occupancy` : ' - Price on request'}</h3>
+      <div className="overflow-x-auto rounded-lg"><table className="w-full min-w-[620px] table-fixed border-collapse text-left text-sm"><thead><tr className="bg-[#175384] text-white">{['STAY / DATES', 'HOTEL', 'ROOMS', 'MEALS'].map((heading) => <th key={heading} className="border border-blue-300/40 p-3 text-[11px] font-bold">{heading}</th>)}</tr></thead><tbody>{group.rows?.length ? group.rows.map((row, rowIndex) => <tr key={row._id || rowIndex} className={rowIndex % 2 ? 'bg-slate-50' : 'bg-white'}><th scope="row" className="border border-slate-100 p-3 align-top text-[#203F65] font-bold">{row.stay}<br />{row.dates}</th><td className="border border-slate-100 p-3 align-top text-[#203F65] font-bold">{row.hotel || 'To be confirmed'}<br /><span className="font-normal text-slate-500">{row.alternativeHotel || 'or Similar'}</span></td><td className="border border-slate-100 p-3 align-top text-slate-600">{row.rooms || 'To be confirmed'}</td><td className="border border-slate-100 p-3 align-top text-slate-600">{row.meals || 'To be confirmed'}</td></tr>) : <tr><td colSpan={4} className="border border-slate-100 p-5 text-xs text-slate-500">Hotel stays have not been specified for this option.</td></tr>}</tbody></table></div>
+      {group.notes && <p className="mt-4 text-xs text-slate-600 leading-relaxed whitespace-pre-line"><strong>Hotel Notes: </strong>{group.notes}</p>}
+    </div>)}
+  </section>;
+}

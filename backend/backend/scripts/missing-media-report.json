@@ -1,0 +1,64 @@
+{
+  "missingOriginals": [
+    {
+      "section": "blogs",
+      "record": "Hidden Ancient Cave Temple Near Coimbatore",
+      "field": "coverImage",
+      "file": "/uploads/blogs/1781186067271-hva66ls5mq.webp"
+    },
+    {
+      "section": "blogs",
+      "record": "Velimalai Trek \u2013 Kanyakumari's Hidden Misty Mountain Adventure",
+      "field": "coverImage",
+      "file": "/uploads/blogs/1781156982304-dyn6xto3h.webp"
+    },
+    {
+      "section": "blogs",
+      "record": "Must Visit Five Waterfalls in Kanyakumari During Your Next Visit",
+      "field": "coverImage",
+      "file": "/uploads/blogs/1781118391124-8ith3l4un2l.webp"
+    },
+    {
+      "section": "blogs",
+      "record": "Europe Tour Packages from Coimbatore",
+      "field": "coverImage",
+      "file": "/uploads/blogs/1781102322278-lujv27kasud.webp"
+    },
+    {
+      "section": "ad-banners",
+      "record": "Europe",
+      "field": "mobileImage",
+      "file": "/uploads/mobile/1783745313682-0wbw0zug1em.webp"
+    },
+    {
+      "section": "ad-banners",
+      "record": "Europe",
+      "field": "desktopImage",
+      "file": "/uploads/desktop/1783745313708-kzsis9h2or.webp"
+    },
+    {
+      "section": "ad-banners",
+      "record": "Kashmir",
+      "field": "mobileImage",
+      "file": "/uploads/mobile/1783745282084-jwzcpmbg6b.webp"
+    },
+    {
+      "section": "ad-banners",
+      "record": "Kashmir",
+      "field": "desktopImage",
+      "file": "/uploads/desktop/1783745282192-94craxed37e.webp"
+    },
+    {
+      "section": "mice-gallery",
+      "record": "center-tl",
+      "field": "imageUrl",
+      "file": "/uploads/mice/1784288789745-frc4lfg709a.webp"
+    },
+    {
+      "section": "customized-holidays",
+      "record": "Cruise Adventure",
+      "field": "heroImage",
+      "file": "/uploads/custom-holidays/1783685645313-1q3y1pg609b.webp"
+    }
+  ]
+}

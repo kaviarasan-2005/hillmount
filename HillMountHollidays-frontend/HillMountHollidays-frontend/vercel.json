@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/veena-api/:path*",
+      "destination": "https://extapi.veenaworld.com/partner/staging/v1/:path*"
+    },
+    {
+      "source": "/:path*",
+      "destination": "/index.html"
+    }
+  ]
+}
